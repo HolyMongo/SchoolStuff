@@ -1,0 +1,39 @@
+def Divide_By_Three(n):
+    print(str(n) + " devided by 3 = " + str(n/3))
+    print(str(Is_Int(n, 3)))
+    print(str(Is_Int_With_If(n, 3)))
+
+def Is_Int(n, d):
+    return n/d == n//d
+
+def Is_Int_With_If(n, d):
+    if n/d == n//d:
+        return True
+    else:
+        return False
+
+Divide_By_Three(10)
+
+
+def Max2(x, y):
+    if x > y:
+        return x
+    else:
+        return y
+
+def Max3(x, y, z):
+    biggestValue = Max2(x, y)
+    biggestValue = Max2(biggestValue, z)
+    print(biggestValue)
+
+def MaxN(n):
+    for i in n:
+        print(i)
+    biggestNumber = n[0]
+    for i in range(len(n)):
+        biggestNumber = Max2(biggestNumber, n[i])
+        print(i)    
+    print(biggestNumber)
+
+Max3(1, 192, 3)
+MaxN([1, 2, 3, 4, 33, 58, 99, 65, 101])
